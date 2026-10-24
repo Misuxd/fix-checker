@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+tasks.json
+settings.json
+history.json
+.venv/
+venv/
